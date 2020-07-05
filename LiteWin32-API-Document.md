@@ -1,13 +1,11 @@
-# LiteWin32 API Document
-## 1. Quick look
-** Environment setting **
-Recommend: Visual Studio 2019 Community plus Windows 10 2007
-After importing the LiteWindow Engine core file, create main.cpp and use #include "LiteWindow.h" and "LiteEngine.h" to import the header file. First, you need to write the callback function of WindowProc, and then write the main function of WinMain without window For class registration and other operations, you only need to create a LiteWindow object, and then you can customize the parameters of the window. Use CreateLiteWindow() to register the window, showWindow() to display the window, and call runMessage() to perform a message loop. A simple window is The creation is complete.
-
-## 2. APIs
-### LiteWindow Class
-| HWND CreateLiteWindow(HINSTANCE,const char*,WNDPROC);	 | 用于窗口类的创建和返回实例句柄。
-void setTitle(const char*);	设定窗口的标题。默认为 LiteWindow Application 。
+# LiteWin32 API 参考文档
+## 1. 快速使用
+将 `LiteWindow Engine` 核心文件导入后，创建 `main.cpp` ，使用 `#include "LiteWindow.h"` 和 `"LiteEngine.h"` 引入头文件，首先需要写好 `WindowProc` 的回调函数，之后写 `WinMain` 的主函数，无需进行窗口类的注册等操作，只需创建 `LiteWindow` 对象，之后可以对窗口的参数进行自定义操作，使用 `CreateLiteWindow()` 注册窗口， `showWindow()` 显示窗口，并调用 `runMessage()` 进行消息循环，一个简单的窗口即创建完成。
+## 2. LiteWindow 类
+| API 函数 | 描述 |
+| -------- | --- |
+| HWND CreateLiteWindow(HINSTANCE,const char*,WNDPROC); | 用于窗口类的创建和返回实例句柄。 |
+| void setTitle(const char*); | 设定窗口的标题。默认为 LiteWindow Application 。 |
 void setStyle(DWORD);	设定窗口风格。
 void setCursor(HCURSOR);	设定光标样式。默认为箭头。
 void setMenu(HMENU hmenu);	指定窗口的菜单。默认不带菜单。
