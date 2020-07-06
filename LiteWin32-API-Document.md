@@ -8,10 +8,10 @@
 | void setStyle(DWORD); | 设定窗口风格。 |
 | void setCursor(HCURSOR); | 设定光标样式。默认为箭头。 |
 | void setMenu(HMENU hmenu); | 指定窗口的菜单。默认不带菜单。 |
-| void setFullScreen(bool b); | 未实现。 |
+| void setFullScreen(bool); | 未实现。 |
 | void setBound(int x,int y,int width,int height); | 设定窗口的边界信息。 |
 | void setSize(int width, int hight); | 设定窗口的大小。 |
-| void setBackGroundColor(DWORD bgc); | 设定窗口的背景。 |
+| void setBackGroundColor(DWORD); | 设定窗口的背景。 |
 | void showWindow(); | 显示窗口。 |
 | int runMessage(); | 进行消息循环。 |
 | LPCWSTR translate_char(const char*); | 未实现。 |
@@ -30,7 +30,7 @@
 | LPCWSTR translate_char(const char* data); | const char* 类型数据转换为 LPCWSTR 。 |
 | void translate_int( int,char* & ); | 将字符串型数据转换为 int 类型。 |
 
-## 5. LiteString 类（未实现）
+## 5. LiteString 类
 | API 函数 | 描述 |
 | -------- | --- |
 | LiteString() | 生成空的 LiteString 对象。 |
@@ -42,6 +42,8 @@
 | void add(LiteString&); | 在 LiteString 末尾加上另一个 LiteString 内容。 |
 | bool letterDecide(char); | 检测 LiteString 对象中是否有对应提供的字符。 |
 | bool letterDecide(char,int); | 检测 LiteString 对象中的指定位置是否有对应提供的字符。 |
+
+* Version 1.2.2 已经实现该类
 
 ## 6. LiteConfigManager 类（未实现）
 | API 函数 | 描述 |
